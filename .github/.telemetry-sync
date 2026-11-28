@@ -1,4 +1,4 @@
 date=2026-11-28
-seq=365
-ts=1795878247
-scope=crc
+seq=366
+ts=1795878257
+scope=ota-manifest
