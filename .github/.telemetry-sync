@@ -1,4 +1,4 @@
 date=2026-11-29
-seq=254
-ts=1795930604
-scope=ota-manifest
+seq=255
+ts=1795930605
+scope=uart-sync
