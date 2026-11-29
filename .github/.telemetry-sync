@@ -1,4 +1,4 @@
 date=2026-11-29
-seq=24
-ts=1795929931
-scope=registry
+seq=25
+ts=1795929935
+scope=uart-sync
