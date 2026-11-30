@@ -1,4 +1,4 @@
 date=2026-11-30
-seq=37
-ts=1796008420
-scope=crc
+seq=38
+ts=1796008421
+scope=uart-sync
