@@ -1,4 +1,4 @@
 date=2026-12-04
-seq=300
-ts=1796353559
-scope=registry
+seq=301
+ts=1796353560
+scope=ota-manifest
